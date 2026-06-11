@@ -1,0 +1,8 @@
+C:\Users\User\Desktop\практика файл\ExportGoods\ExportGoods\Debug\ExportGoods.AddEditForm.resources
+C:\Users\User\Desktop\практика файл\ExportGoods\ExportGoods\Debug\ExportGoods.AdminForm.resources
+C:\Users\User\Desktop\практика файл\ExportGoods\ExportGoods\Debug\ExportGoods.GameForm.resources
+C:\Users\User\Desktop\практика файл\ExportGoods\ExportGoods\Debug\ExportGoods.MainForm.resources
+C:\Users\User\Desktop\практика файл\ExportGoods\ExportGoods\Debug\ExportGoods.PasswordForm.resources
+C:\Users\User\Desktop\практика файл\ExportGoods\ExportGoods\Debug\ExportGoods.QueryForm.resources
+C:\Users\User\Desktop\практика файл\ExportGoods\ExportGoods\Debug\ExportGoods.UserForm.resources
+C:\Users\User\Desktop\практика файл\ExportGoods\ExportGoods\Debug\ExportGoods.vcxproj.GenerateResource.cache

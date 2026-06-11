@@ -1,0 +1,90 @@
+  ExportGoods.AddEditForm.resources - Embedded, ContainedInManifestFile, 
+  ExportGoods.AdminForm.resources - Embedded, ContainedInManifestFile, 
+  ExportGoods.GameForm.resources - Embedded, ContainedInManifestFile, 
+  ExportGoods.MainForm.resources - Embedded, ContainedInManifestFile, 
+  ExportGoods.PasswordForm.resources - Embedded, ContainedInManifestFile, 
+  ExportGoods.QueryForm.resources - Embedded, ContainedInManifestFile, 
+  ExportGoods.UserForm.resources - Embedded, ContainedInManifestFile, 
+ImageRuntimeVersion: v4.0.30319
+Assembly ExportGoods, Version=0.0.*, Culture=Инвариантный язык (Инвариантная страна): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class ExportGoods.AddEditForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Boolean IsOK : Public
+    System.String Country : Public
+    System.String Manufacturer : Public
+    System.String Name : Public
+    System.String Date : Public
+    System.Windows.Forms.TextBox textBox4 : Public
+    System.Windows.Forms.Button buttonCancel : Public
+    System.Windows.Forms.Button buttonOK : Public
+    Int32 Quantity : Public
+    System.Windows.Forms.TextBox txtCountry : Public
+    System.Windows.Forms.TextBox txtManufacturer : Public
+    System.Windows.Forms.TextBox txtName : Public
+    System.Windows.Forms.TextBox txtQuantity : Public
+Class ExportGoods.GoodsItem: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Int32 Id : Public
+    System.String Country : Public
+    System.String Manufacturer : Public
+    System.String Name : Public
+    System.String Date : Public
+    Int32 Quantity : Public
+Class ExportGoods.GoodsTable: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    LoadFromFile(): PrivateScope, Public, HideBySig
+    SaveToFile(): PrivateScope, Public, HideBySig
+    GetAll(): PrivateScope, Public, HideBySig
+    Add(String, String, String, String, Int32): PrivateScope, Public, HideBySig
+    Update(Int32, String, String, String, String, Int32): PrivateScope, Public, HideBySig
+    Delete(Int32): PrivateScope, Public, HideBySig
+    FindById(Int32): PrivateScope, Public, HideBySig
+Class ExportGoods.QueryForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(ExportGoods.GoodsTable, System.Windows.Forms.DataGridView): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class ExportGoods.AdminForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    Boolean IsOK : Public
+    System.String Country : Public
+    System.String Manufacturer : Public
+    System.String Name : Public
+    System.String Date : Public
+    Int32 Quantity : Public
+    System.Windows.Forms.TextBox txtCountry : Public
+    System.Windows.Forms.TextBox txtManufacturer : Public
+    System.Windows.Forms.TextBox txtName : Public
+    System.Windows.Forms.TextBox txtDate : Public
+    System.Windows.Forms.TextBox txtQuantity : Public
+    System.Windows.Forms.Button buttonOK : Public
+    System.Windows.Forms.Button buttonCancel : Public
+Class ExportGoods.GameForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class ExportGoods.PasswordForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class ExportGoods.UserForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class ExportGoods.MainForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
